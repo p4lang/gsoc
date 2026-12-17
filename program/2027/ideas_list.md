@@ -53,11 +53,11 @@ It means we expect you to have made relevant contributions in order to demonstra
 
 **Category 1:**
 
-- [Project 1.1:](#project-1.1)
+- [Project 1.1: Ditch the garbage collector: modern memory management for p4c](#project-1.1)
 
 ---
 
-### <a name='project-2.2'></a> Project 2.2: Finish the GC-less p4c: deterministic memory management for the whole compiler [⤴️](#index)
+### <a name='project-1.1'></a> Project 1.1: Finish the GC-less p4c: deterministic memory management for the whole compiler [⤴️](#index)
 
 **Basic info**
 
