@@ -1,4 +1,4 @@
-# P4 GSoC 2026 Application instructions
+# P4 GSoC 2027 Application instructions
 
 ## Before the Application
 
@@ -7,8 +7,9 @@
   [timeline](https://developers.google.com/open-source/gsoc/timeline), and
   [contributor guide](https://google.github.io/gsocguides/student).
 - Check out our
-  [organization profile](https://summerofcode.withgoogle.com/programs/2026/organizations/the-p4-language-consortium),
+  [organization profile](https://summerofcode.withgoogle.com/programs/2027/organizations/the-p4-language-consortium),
   [learning materials](/handbook/learning_materials.md),
+  [AI Policy](https://github.com/p4lang/.github/blob/main/AIPOLICY.md)
   [contributor guidance](/handbook/contributor_guidance.md), which are mandatory for all contributors, and the
   [ideas list](ideas_list.md)
   to see if they fit your interests and skills.
