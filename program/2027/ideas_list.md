@@ -9,6 +9,7 @@ Please check our [Contributor Guidance](/handbook/contributor_guidance.md) for d
 ⭐ = available as primary mentor
 
 1. ⭐ Jose Gomez ([@gomezgaona](https://github.com/gomezgaona))
+2. Samia Choueiri
 
 ## FAQ
 
@@ -64,7 +65,7 @@ It means we expect you to have made relevant contributions in order to demonstra
 
 - Potential mentors
   - Primary: Jose Gomez
-  - Support: (TBD)
+  - Support: Samia Choueiri
 - Skills
   - Required: P4, Python, basic networking
   - Preferred: QUIC, BMv2, Mininet, PTF
