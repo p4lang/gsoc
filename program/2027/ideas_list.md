@@ -51,35 +51,43 @@ It means we expect you to have made relevant contributions in order to demonstra
 
 ### Index
 
-**Category 1: **
-  - [Project 1.1: ](#project-1.1)
+**Category 1: core P4 tooling**
+  - [Project 1.1: Katran in P4: a real load balancer on p4c's eBPF back end](#project-1.1)
 
 
 ---
 
-### <a name='project-1.1'></a> Project  [⤴️](#index)
+### <a name='project-1.1'></a> Project 1.1: Katran in P4: a real load balancer on p4c's eBPF back end [⤴️](#index)
 
 **Basic info**
 
-![diffi-medium] ![size-m]
+![diffi-medium] ![size-l]
 
 - Potential mentors
-  - Primary: 
-  - Support: 
+  - Primary: (TBD)
+  - Support: (TBD)
 - Skills
-  - Required: 
-  - Preferred: 
-- Discussion thread: 
-
-**Alternative qualification task**
+  - Required: P4, C, Python
+  - Preferred: eBPF, C++
+- Discussion thread: [p4lang/p4c#4863](https://github.com/p4lang/p4c/issues/4863)
 
 **Project description**
 
+When I first ran Katran, a real load balancer, on p4c, no packet got through at all: 0 of 6 tests passed. I fixed the program and tested it with real packets until traffic actually flowed, and along the way I kept hitting compiler bugs that had nothing to do with my code. That is the work I want to keep doing. I want p4c to run real dataplane programs end to end, so the next person finds out from CI instead of from a network that quietly drops traffic.
+
 **Expected outcomes**
 
+- Connection tracking, so that when a server is added, the connections already open keep the server they started on and only new flows see the new server.
+- Consistent hashing, so that when a server is removed almost only the flows that were on it move, instead of every connection being reshuffled.
+- A differential test that sends the same packets through Katran's C implementation and the p4c version and compares the chosen server and the outer headers, with every mismatch either explained or fixed.
+- The bugs this comparison exposes fixed upstream with regression tests, so the next person gets a failing test instead of traffic that silently disappears.
+- A short guide to running real packet tests against the eBPF backend, so the setup does not have to be rediscovered from scratch.
 
 **Resources**
-*
+
+- [Katran](https://github.com/facebookincubator/katran), the original load balancer in C
+- [Dscano/P4-Katran](https://github.com/Dscano/P4-Katran), Davide Scano's P4 port
+- [p4lang/p4c#6231](https://github.com/p4lang/p4c/pull/6231), the port as a p4c example with packet tests
 
 ---
 
