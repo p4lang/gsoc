@@ -9,11 +9,11 @@ These rules are intended to make the program rewarding and problem-free for ever
 - **Learn Some P4**
     For all our projects, it’s good to know some P4. Check out our [learning materials](learning_materials.md).
 
-- **Managing Commitments and Avoiding Burnout During GSoC**
-    Please note that Google Summer of Code requires a time commitment of 20-40 hours per week, depending on the size of the tasks you choose. If you're considering taking on an additional part-time job, have extensive exams, or plan an extended vacation during the program, you need to carefully evaluate whether you can manage all these commitments without risking burnout. To help us better assess your availability, <ins>please make sure to explicitly list any other obligations in your application.</ins>
-
 - **Get in touch with us and our community**
     In particular, visit our [Zulip workspace](https://p4lang.zulipchat.com/), [P4 forum](https://forum.p4.org), [P4 LinkedIn](https://www.linkedin.com/company/p4-language-consortium/) and/or email the mentors listed on the ideas list of the [latest program](/README.md#programs) for each project that sounds appealing to you.
+
+- **Proposal Limit**
+  <ins>A GSoC contributor shall not submit more than two (2) proposals.</ins> Before contacting the organization's administrators or mentors, a contributor shall read and understand the project ideas published by the organization and carry out a self-evaluation to identify the project ideas that best suit the contributor. In particular, the self-evaluation shall address, for each project idea, whether the contributor is interested in it, possesses the skills it requires, and is willing to commit to it.
 
 - **Respect Mentors, Deliver on Time**
     The P4 Language Consortium values your enthusiasm and willingness to contribute. However, contacting mentors on multiple platforms, sending repeated messages, or asking for shortcuts may be viewed as unprofessional. Likewise, requesting last-minute reviews or urgent feedback when you are close to a deadline can be interpreted as a lack of reliability. Please remember that P4 mentors and admins volunteer their time to support a meaningful and successful GSoC experience.
@@ -25,6 +25,8 @@ These rules are intended to make the program rewarding and problem-free for ever
 
     The P4 Consortium reserves the right to reject any proposal that, in the judgment of its admins and/or mentors, does not demonstrate sufficient independent effort and original authorship by the applicant.
 
+- **Managing Commitments and Avoiding Burnout During GSoC**
+    Please note that Google Summer of Code requires a time commitment of 20-40 hours per week, depending on the size of the tasks you choose. If you're considering taking on an additional part-time job, have extensive exams, or plan an extended vacation during the program, you need to carefully evaluate whether you can manage all these commitments without risking burnout. To help us better assess your availability, <ins>please make sure to explicitly list any other obligations in your application.</ins>
 
 ## Before you are accepted
 
